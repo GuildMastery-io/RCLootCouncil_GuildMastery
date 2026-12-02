@@ -1,8 +1,8 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: RCLootCouncil - GuildMastery
 ## Notes: Export and history RCLootCouncil votes - /gm export - /gm history
 ## Author: Ged
-## Version: 1.5.4
+## Version: 1.5.5
 ## Dependencies: RCLootCouncil
 ## IconTexture: Interface\AddOns\RCLootCouncil_GuildMastery\Media\logo-gm.png
 ## SavedVariables: RCLootCouncil_GuildMasteryDB, RCLootCouncil_GuildMasterySyncInbox

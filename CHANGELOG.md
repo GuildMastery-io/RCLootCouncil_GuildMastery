@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.5 · 2026-12-01
+
+### Compatibility
+
+- **World of Warcraft Retail 12.1.7**: Interface bumped `120105` → `120107`. No functional changes; marks the addon up to date so it no longer shows as out of date in the client.
+
 ## 1.5.4 — 2026-10-24
 
 ### Fixed
